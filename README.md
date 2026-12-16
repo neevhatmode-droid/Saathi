@@ -12,6 +12,28 @@ Setup only. All app code will be written during the event on 26-27 Dec.
 
 - Build plan: https://claude.ai/artifact/AvtM6RxG13gZSeZrj5o5ZK
 - Pre-event setup guide: https://claude.ai/artifact/KJ5FGopJLPVA7KHPZSeaEA
+- Workspace plan: https://claude.ai/artifact/VkA1jH25oGeyji3izyz6vw
+
+## Folders
+
+| Folder | What goes there |
+|---|---|
+| `backend/` | FastAPI app, Claude agent, tools, scheduler, SQLite |
+| `dashboard/` | Next.js family dashboard |
+| `demo/` | Prescription photo, test scripts, backup video |
+| `docs/` | Architecture image, slides |
+| `secrets/` | Google service account JSON (git-ignored, create locally) |
+
+Every file in `backend/` is a stub with TODOs for now.
+
+## Local setup
+
+```bash
+cp .env.example .env          # then fill in keys
+mkdir -p secrets              # put google-service-account.json here
+cd backend && python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+```
 
 ## MVP
 
